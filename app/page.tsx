@@ -21,7 +21,7 @@ export default function Home() {
   const xUrl = findSocialUrl("X (Twitter)");
   const linkedInUrl = findSocialUrl("LinkedIn");
   const spotifyUrl = findSocialUrl("Spotify");
-  const resumeDownloadName = `${resume.name}.pdf`;
+  const resumeDownloadName = `${resume.name.replaceAll(" ", "_")}_cv.pdf`;
 
   return (
     <div className="text-foreground py-2 px-4 sm:px-6 selection:bg-primary/20">

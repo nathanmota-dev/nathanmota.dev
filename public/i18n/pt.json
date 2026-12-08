@@ -116,36 +116,36 @@
     "position": "Engenheiro de software",
     "location": "Ribeirão Preto, SP, Brasil",
     "about": "Desenvolvedor Full-Stack apaixonado por resolver problemas!",
-    "summary": "Desenvolvedor Full-Stack com mais de 2 anos de experiência na construção de aplicações web completas, do Front-End ao Back-End. Formado em Sistemas de Informação pela UFU, comecei minha trajetória como técnico em informática na Unesp FCAV, onde desenvolvi meus primeiros projetos de programação. Atualmente, trabalho na construção de soluções escaláveis, integração de sistemas e aplicação de boas práticas de engenharia de software.",
+    "summary": "Desenvolvedor Full-Stack com mais de 2 anos de experiência na construção de aplicações web completas, do Front-End ao Back-End. Formado em Sistemas de Informação pela UFU, comecei minha trajetória como técnico em informática na Unesp FCAV, onde desenvolvi meus primeiros projetos de programação. Tenho experiência na construção de soluções escaláveis, integração de sistemas e aplicação de boas práticas de engenharia de software.",
     "initialPhrase": "Desenvolvo produtos web confiáveis e escaláveis, modernizando sistemas legados, otimizando bancos de dados e integrando serviços em nuvem.",
     "education": {
       "item0": {
         "school": "Universidade Federal de Uberlândia (UFU)",
-        "degree": "Sistemas de Informação"
+        "degree": "Bacharelado em Sistemas de Informação"
       },
       "item1": {
-        "school": "Universidade Estadual Paulista (Unesp)",
+        "school": "Universidade Estadual Paulista (Unesp FCAV)",
         "degree": "Técnico em Informática"
       }
     },
     "work": {
       "item0": {
-        "title": "Desenvolvedor Full-Stack (foco em Front-End)",
-        "end": "Atual",
+        "title": "Desenvolvedor Full Stack",
+        "end": "2026",
         "badge": "Remoto",
-        "description": "Atuei no desenvolvimento e na manutenção de aplicações web em diversos projetos, contribuindo em diferentes contextos e tecnologias.\nFront-end: Refatorei e modernizei interfaces a partir de layouts do Figma usando Angular, HTML, CSS, JavaScript e TypeScript. Desenvolvi componentes reutilizáveis, melhorei a consistência visual e a experiência do usuário.\nBack-end: Contribuí em aplicações PHP e C# criando e mantendo operações CRUD, corrigindo bugs e refatorando código legado para melhorar estrutura, legibilidade e desempenho.\nIntegração com a nuvem: Trabalhei com serviços AWS como S3 e EC2 para apoiar a infraestrutura e a implantação das aplicações."
+        "description": "Desenvolvi funcionalidades e componentes reutilizáveis em Angular e TypeScript para múltiplos projetos da empresa, modernizando interfaces a partir de layouts do Figma.\nDefini com a equipe a arquitetura do back-end em C# e .NET (módulos, DTOs e regras de negócio) e desenvolvi as APIs REST que atendem o front-end.\nRefatorei a estrutura de aplicações Angular, seguindo boas práticas de arquitetura e melhorando a consistência visual entre telas.\nCriei scripts de migração em Python e integrei as aplicações a APIs externas e serviços da AWS (S3 e EC2)."
       },
       "item1": {
-        "title": "Desenvolvedor Full-Stack",
+        "title": "Desenvolvedor Full Stack",
         "end": "2025",
         "badge": "Remoto",
-        "description": "Apoiei o desenvolvimento de funcionalidades de simulação SDF por meio de interfaces web, contribuindo com melhorias no front-end e no back-end.\nModernizei a arquitetura legada, migrando implementações antigas em JavaScript/PHP para soluções mais estruturadas e fáceis de manter.\nOtimizei consultas MySQL para melhorar o desempenho do sistema e a eficiência na recuperação de dados.\nColaborei com diferentes equipes para garantir integrações estáveis e melhorias contínuas na confiabilidade das aplicações."
+        "description": "Desenvolvi suporte a simulações com atraso de SDF no navegador, estendendo ferramentas open source para visualização de waveforms, viabilizando análises complexas de hardware via web que tradicionalmente eram restritas a execuções locais.\nModernizei a arquitetura do sistema, substituindo ferramentas legadas (Grocery CRUD) por interfaces construídas do zero com JavaScript e PHP, renovando a identidade visual e a experiência do usuário.\nOtimizei o desempenho e a estabilidade da plataforma (PHP e MySQL), refatorando consultas SQL no banco de dados, implementando validações de segurança no back-end e garantindo a integridade dos dados."
       },
       "item2": {
-        "title": "Desenvolvedor Full-Stack",
+        "title": "Desenvolvedor Full Stack",
         "end": "2025",
         "badge": "Híbrido",
-        "description": "Participei do projeto da plataforma X-RAT, voltada à análise de grupos de falhas de software e à identificação de causas raiz.\nFront-end (principal responsabilidade): Projetei e implementei a interface usando React, Vite, Tailwind CSS, React Query e Chart.js, priorizando desempenho, usabilidade e clareza na visualização de dados.\nBack-end: Desenvolvi funcionalidades com Python e FastAPI para processar dataframes e arquivos de logs EVTX.\nIntegrei os sistemas de front-end e back-end para permitir a geração e visualização automatizadas de relatórios de confiabilidade."
+        "description": "Contribuí para o projeto de análise de grupos de falhas de software, implementando recursos que permitiram identificar causas em arquivos de log automaticamente.\nRealizei a implementação do front-end em React, Vite e Tailwind CSS, criando interfaces modernas e responsivas que priorizaram desempenho e experiência do usuário.\nIntegrei o front-end ao back-end em FastAPI por meio de APIs REST para visualização de relatórios de confiabilidade automatizados."
       },
       "item3": {
         "title": "Instrutor de programação web",

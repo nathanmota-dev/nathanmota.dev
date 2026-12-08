@@ -116,36 +116,36 @@
     "position": "Software Engineer",
     "location": "Ribeirão Preto, SP, Brasil",
     "about": "Full-Stack Developer passionate about solving problems!",
-    "summary": "Full-Stack Developer with over 2 years of experience building complete web applications, from Front-End to Back-End. Graduated in Information Systems from UFU, I started my journey as an IT Technician at Unesp FCAV, where I developed my first programming projects. Currently, I work on building scalable solutions, system integrations, and applying software engineering best practices.",
+    "summary": "Full-Stack Developer with over 2 years of experience building complete web applications, from Front-End to Back-End. Graduated in Information Systems from UFU, I started my journey as an IT Technician at Unesp FCAV, where I developed my first programming projects. I have experience building scalable solutions, integrating systems, and applying software engineering best practices.",
     "initialPhrase": "I build reliable web products that scale, modernizing legacy systems, optimizing databases, and integrating cloud services.",
     "education": {
       "item0": {
         "school": "Federal University of Uberlândia (UFU)",
-        "degree": "Information Systems"
+        "degree": "Bachelor's Degree in Information Systems"
       },
       "item1": {
-        "school": "São Paulo State University (Unesp)",
+        "school": "São Paulo State University (Unesp FCAV)",
         "degree": "Computer Technician (IT)"
       }
     },
     "work": {
       "item0": {
-        "title": "Full-Stack Developer (Front-End Focus)",
-        "end": "Present",
+        "title": "Full Stack Developer",
+        "end": "2026",
         "badge": "Remote",
-        "description": "Worked on the development and maintenance of web applications across multiple projects, contributing in different contexts and technology stacks.\n\n            Front-end: Refactored and modernized interfaces based on Figma layouts using Angular, HTML, CSS, JavaScript, and TypeScript. Developed reusable components, improved UI consistency, and enhanced overall user experience.\n\n            Back-end: Contributed to PHP and C# applications by creating and maintaining CRUD operations, fixing bugs, and refactoring legacy code to improve structure, readability, and performance.\n\n            Cloud integration: Worked with AWS services such as S3 and EC2 to support application infrastructure and deployments."
+        "description": "Built features and reusable components in Angular and TypeScript for multiple company projects, modernizing interfaces based on Figma layouts.\nDefined the C# and .NET back-end architecture with the team (modules, DTOs and business rules) and built the REST APIs that serve the front-end.\nRefactored the structure of Angular applications, following architecture best practices and improving visual consistency across screens.\nWrote migration scripts in Python and integrated the applications with external APIs and AWS services (S3 and EC2)."
       },
       "item1": {
-        "title": "Full-Stack Developer",
+        "title": "Full Stack Developer",
         "end": "2025",
         "badge": "Remote",
-        "description": "Supported the development of SDF simulation features through web interfaces, contributing to both front-end and back-end improvements.\n\n            Modernized legacy architecture by transitioning older JavaScript/PHP implementations into more structured and maintainable solutions.\n\n            Optimized MySQL queries to improve system performance and data retrieval efficiency.\n\n            Collaborated across teams to ensure stable integrations and continuous improvements in application reliability."
+        "description": "Built support for simulations with SDF delays in the browser by extending open source waveform viewing tools, enabling complex hardware analysis on the web that was traditionally limited to local runs.\nModernized the system architecture, replacing legacy tools (Grocery CRUD) with interfaces built from scratch in JavaScript and PHP, renewing the visual identity and user experience.\nImproved the performance and stability of the platform (PHP and MySQL) by refactoring SQL queries, implementing back-end security validations and ensuring data integrity."
       },
       "item2": {
-        "title": "Full-Stack Developer",
+        "title": "Full Stack Developer",
         "end": "2025",
         "badge": "Hybrid",
-        "description": "Participated in the X-RAT platform project, focused on analyzing software failure groups and identifying root causes.\n\n            Front-end (main responsibility): Designed and implemented the user interface using React, Vite, Tailwind CSS, React Query, and Chart.js, prioritizing performance, usability, and data visualization clarity.\n\n            Back-end: Developed features using Python and FastAPI for processing dataframes and EVTX log files.\n\n            Integrated front-end and back-end systems to enable automated reliability report generation and visualization."
+        "description": "Contributed to a project analyzing groups of software failures, implementing features that automatically identify causes in log files.\nBuilt the front-end with React, Vite and Tailwind CSS, creating modern, responsive interfaces that prioritized performance and user experience.\nIntegrated the front-end with the FastAPI back-end through REST APIs to display automated reliability reports."
       },
       "item3": {
         "title": "Web Programming Instructor",

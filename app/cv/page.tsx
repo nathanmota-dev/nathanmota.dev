@@ -173,7 +173,7 @@ export default function Cv() {
                                             {education.school}
                                         </h3>
                                         <div className="text-sm tabular-nums text-gray-500">
-                                            {education.start} - {education.end}
+                                            {education.end}
                                         </div>
                                     </div>
                                 </CardHeader>
