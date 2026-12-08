@@ -214,6 +214,29 @@ export const RESUME_DATA = {
             },
         },
         {
+            slug: "life-board",
+            image: "projects/life-board/dashboard-1920.jpg",
+            techStack: [
+                "React",
+                "TypeScript",
+                "Rust",
+                "Axum",
+                "SQLite",
+                "Electron",
+                "TailwindCSS",
+                "Shadcn/ui",
+                "Vitest",
+                "Playwright",
+            ],
+            githubUrl: "https://github.com/nathanmota-dev/life-board",
+            deployUrl: "https://lifeboard.nathanmota.dev",
+            type: "fullstack",
+            link: {
+                label: "https://lifeboard.nathanmota.dev",
+                href: "https://lifeboard.nathanmota.dev",
+            },
+        },
+        {
             image: "projects/distributed.jpeg",
             techStack: [
                 "Node",
