@@ -153,6 +153,31 @@ export const RESUME_DATA = {
         {
             // A slug gives the project a case study page at /projects/[slug],
             // written in projects/<slug>.<pt|en>.md.
+            slug: "ticketing-platform",
+            image: "projects/ticketing-platform/cover.jpg",
+            techStack: [
+                ".NET",
+                "C#",
+                "PostgreSQL",
+                "Redis",
+                "RabbitMQ",
+                "Stripe",
+                "Cloudflare R2",
+                "OpenTelemetry",
+                "Docker",
+                "Terraform",
+                "Angular",
+                "TypeScript",
+            ],
+            githubUrl: "https://github.com/nathanmota-dev/ticketing-platform",
+            deployUrl: "https://ticketing-platform-ui.vercel.app",
+            type: "fullstack",
+            link: {
+                label: "https://ticketing-platform-ui.vercel.app",
+                href: "https://ticketing-platform-ui.vercel.app",
+            },
+        },
+        {
             slug: "personal-financial-control",
             image: "projects/personal-financial-control/dashboard-1920.jpg",
             techStack: [

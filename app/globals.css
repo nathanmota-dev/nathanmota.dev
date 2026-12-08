@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* The theme toggle sets .dark on <html>, so dark: follows it, not the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -193,12 +196,23 @@ article pre .sh__line::before {
   color: #ddd6fe;
 }
 
+/* Links use the same chip look as inline code, in both themes. */
 article a {
-  @apply text-zinc-950 underline decoration-purple-500 underline-offset-4 font-medium;
+  @apply inline-block max-w-full rounded px-1.5 font-medium leading-normal transition-shadow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-500;
+  background-color: #f5f3ff;
+  color: #5b21b6;
+  box-shadow: 0 0 0 1px #ddd6fe;
 }
 
 .dark article a {
-  @apply dark:decoration-purple-600;
+  background-color: #27272a;
+  color: #ddd6fe;
+  box-shadow: 0 0 0 1px #52525b;
+}
+
+article a:hover,
+.dark article a:hover {
+  box-shadow: 0 0 0 1px #8b5cf6;
 }
 
 /* Clicking an image opens it enlarged (see ImageLightbox). */
@@ -212,7 +226,7 @@ article img {
 
 /* Diagrams are drawn for a light background: flip their lightness in dark
    mode and rotate the hue back, so the accent colors stay recognizable. */
-.dark article img[src$=".svg"] {
+.dark article img:is([src$=".svg"], [src$="/architecture.png"]) {
   filter: invert(1) hue-rotate(180deg);
   border-color: #d4d4d8;
 }
@@ -247,7 +261,7 @@ article img {
   outline: 1px solid #3f3f46;
 }
 
-.dark .lightbox-image img[src$=".svg"] {
+.dark .lightbox-image img:is([src$=".svg"], [src$="/architecture.png"]) {
   filter: invert(1) hue-rotate(180deg);
 }
 
