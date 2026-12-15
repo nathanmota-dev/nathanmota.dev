@@ -46,7 +46,9 @@
     "next": "Next screen",
     "slide": "Screen {current} of {total}",
     "expand": "Enlarge: {alt}",
-    "close": "Close image"
+    "close": "Close image",
+    "others": "Other projects",
+    "othersDescription": "Study projects and college assignments from when I was starting out."
   },
   "setup": {
     "title": "My Setup",

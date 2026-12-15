@@ -18,3 +18,13 @@ export interface ProjectCardProps {
     tags: readonly string[];
     link?: string;
 }
+
+export interface CompactProjectCardProps {
+    title: string;
+    description: string;
+    tags: readonly string[];
+    githubLink?: string;
+    deployLink?: string;
+    type: ProjectType;
+    image: string;
+}

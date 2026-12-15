@@ -46,7 +46,9 @@
     "next": "Próxima tela",
     "slide": "Tela {current} de {total}",
     "expand": "Ampliar: {alt}",
-    "close": "Fechar imagem"
+    "close": "Fechar imagem",
+    "others": "Outros projetos",
+    "othersDescription": "Projetos de estudo e trabalhos de faculdade de quando comecei."
   },
   "setup": {
     "title": "Meu setup",

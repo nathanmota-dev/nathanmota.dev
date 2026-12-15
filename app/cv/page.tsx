@@ -194,7 +194,7 @@ export default function Cv() {
                 <Section className="print-force-new-page scroll-mb-16">
                     <h2 className="text-xl font-bold">{t("projects")}</h2>
                     <div className="-mx-3 grid grid-cols-1 gap-3 print:grid-cols-3 print:gap-2 md:grid-cols-2 lg:grid-cols-3">
-                        {resume.projects.map((project) => {
+                        {resume.projects.filter((project) => "featured" in project && project.featured).map((project) => {
                             return (
                                 <ProjectCard
                                     key={project.title}

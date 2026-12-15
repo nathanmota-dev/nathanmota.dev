@@ -167,7 +167,10 @@ export const RESUME_DATA = {
         {
             // A slug gives the project a case study page at /projects/[slug],
             // written in projects/<slug>.<pt|en>.md.
+            // featured: shown in the main grid and on the CV; the rest go to
+            // "Other projects". Don't reorder: i18n keys follow array index.
             slug: "ticketing-platform",
+            featured: true,
             image: "projects/ticketing-platform/cover.jpg",
             techStack: [
                 ".NET",
@@ -193,6 +196,7 @@ export const RESUME_DATA = {
         },
         {
             slug: "personal-financial-control",
+            featured: true,
             image: "projects/personal-financial-control/dashboard-1920.jpg",
             techStack: [
                 "Next",
@@ -215,6 +219,7 @@ export const RESUME_DATA = {
         },
         {
             slug: "life-board",
+            featured: true,
             image: "projects/life-board/dashboard-1920.jpg",
             techStack: [
                 "React",
@@ -237,6 +242,7 @@ export const RESUME_DATA = {
             },
         },
         {
+            featured: true,
             image: "projects/distributed.jpeg",
             techStack: [
                 "Node",
