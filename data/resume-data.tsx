@@ -15,7 +15,6 @@ import {
     SiPostman,
     SiVercel,
     SiWarp,
-    SiX,
     SiZedindustries,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
@@ -42,12 +41,6 @@ export const RESUME_DATA = {
                 url: "https://www.linkedin.com/in/nathansmota/",
                 icon: FaLinkedin,
                 showOnCv: true,
-            },
-            {
-                name: "X (Twitter)",
-                url: "https://x.com/pq_nathan",
-                icon: SiX,
-                showOnCv: false,
             },
             {
                 name: "Spotify",
