@@ -43,6 +43,12 @@ export const RESUME_DATA = {
                 showOnCv: true,
             },
             {
+                name: "Discord",
+                url: "https://discord.com/users/377397664804765696",
+                icon: SiDiscord,
+                showOnCv: false,
+            },
+            {
                 name: "Spotify",
                 url: "https://open.spotify.com/user/d9zhqx5tfnna0pqx4or91e3re?si=bcf6f90eae0446d8",
                 icon: FaSpotify,

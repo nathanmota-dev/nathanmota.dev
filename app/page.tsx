@@ -2,8 +2,9 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import Link from "next/link";
 import { FaLinkedin, FaSpotify } from "react-icons/fa";
-import { FiBookOpen, FiMessageCircle, FiBox, FiLayers } from "react-icons/fi";
+import { FiBookOpen, FiMessageCircle, FiBox } from "react-icons/fi";
 import { SlScreenDesktop } from "react-icons/sl";
+import { SiDiscord } from "react-icons/si";
 import { Badge } from "@/components/badge/badge";
 import CardBio from "@/components/cards/card-bio/card-bio";
 import { getResumeData } from "@/data/resume-data";
@@ -17,6 +18,7 @@ export default function Home() {
   const findSocialUrl = (name: string) =>
     resume.contact.social.find((item) => item.name === name)?.url ?? "#";
 
+  const discordUrl = findSocialUrl("Discord");
   const linkedInUrl = findSocialUrl("LinkedIn");
   const spotifyUrl = findSocialUrl("Spotify");
   const resumeDownloadName = `${resume.name.replaceAll(" ", "_")}_cv.pdf`;
@@ -91,12 +93,14 @@ export default function Home() {
             className="md:col-span-3"
           />
 
-          {/* Projects */}
+          {/* Discord */}
           <CardBio
             variant="social"
-            href="/projects"
-            icon={FiLayers}
-            text={t("projects")}
+            href={discordUrl}
+            external
+            icon={SiDiscord}
+            iconClassName="w-5 h-5"
+            text="Discord"
             className="md:col-span-3"
           />
 
